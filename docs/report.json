@@ -1,6 +1,73 @@
 {
-  "generated_at": "2026-12-21T16:40:19.648003+00:00",
+  "generated_at": "2026-12-22T14:49:09.799634+00:00",
   "brands": [
+    {
+      "brand_name": "Votary",
+      "matched_query": "watchlist",
+      "evidence_link": "",
+      "website": "https://votary.co.uk",
+      "news_mentions": [],
+      "contact": {
+        "primary_email": "sales@VOTARY.co.uk",
+        "other_emails": [
+          "aa4cacd33be28673d7e69be559ce7ad7@o4506196830715904.ingest.us.sentry.io",
+          "sales@votary.co.uk",
+          "skincare@VOTARY.co.uk",
+          "skincare@votary.co.uk"
+        ],
+        "contact_form_url": "https://votary.co.uk/stockists",
+        "checked_pages": [
+          "https://votary.co.uk/sitemap.xml",
+          "https://votary.co.uk/stockists",
+          "https://votary.co.uk/pages/contact-us",
+          "https://votary.co.uk/collections/blemish-breakout-prone",
+          "https://votary.co.uk/products/e-gift-card-uk",
+          "https://votary.co.uk/collections/sets-and-offers/products/super-renewal-trio"
+        ]
+      },
+      "site": {
+        "pages": {
+          "homepage": "https://votary.co.uk",
+          "products": "https://votary.co.uk/products",
+          "shop": "https://votary.co.uk/shop",
+          "collections": "https://votary.co.uk/collections",
+          "press": "https://votary.co.uk/press",
+          "journal": "https://votary.co.uk/journal"
+        },
+        "fetched_pages": {
+          "homepage": {
+            "url": "https://votary.co.uk",
+            "snippet": "VOTARY | High Performance, Plant-powered Skincare All taxes included for UK, USA, EU Get up to 50% off in our New Year Sale! ✨ NEW YEAR SALE MAKEUP SHOP Shop All Shop All Find Your Routine Minis + Free Washbag New Year Sale Cleansers and Toners Serums & Facial Oils Masks & Peels Creams Bath and Body Eye Care Accessories Minis + Free Washbag FIND YOUR ROUTINE THE VOTARY STORY REVIEWS AND AWARDS Search Login CONTACT US UK/EU Store US Store Rest of the World AI 0 All taxes included for UK, USA, EU Get up to 50% off in our New Year Sale! ✨ Login ✦ ASK AI CONTACT US 0 Your Cart is Empty Continue Shopping £0 Subtotal All taxes included for UK, USA, EU. Checkout SHOP FIND YOUR ROUTINE NEW YEAR SALE"
+          },
+          "products": {
+            "url": "https://votary.co.uk/products",
+            "snippet": "Collections - VOTARY All taxes included for UK, USA, EU Get up to 50% off in our New Year Sale! ✨ NEW YEAR SALE MAKEUP SHOP Shop All Shop All Find Your Routine Minis + Free Washbag New Year Sale Cleansers and Toners Serums & Facial Oils Masks & Peels Creams Bath and Body Eye Care Accessories Minis + Free Washbag FIND YOUR ROUTINE THE VOTARY STORY REVIEWS AND AWARDS Search Login CONTACT US UK/EU Store US Store Rest of the World AI 0 All taxes included for UK, USA, EU Get up to 50% off in our New Year Sale! ✨ Login ✦ ASK AI CONTACT US 0 Your Cart is Empty Continue Shopping £0 Subtotal All taxes included for UK, USA, EU. Checkout SHOP FIND YOUR ROUTINE NEW YEAR SALE THE VOTARY STORY REVIEWS AND"
+          },
+          "shop": {
+            "url": "https://votary.co.uk/shop",
+            "snippet": "VOTARY | High Performance, Plant-powered Skincare All taxes included for UK, USA, EU Get up to 50% off in our New Year Sale! ✨ NEW YEAR SALE MAKEUP SHOP Shop All Shop All Find Your Routine Minis + Free Washbag New Year Sale Cleansers and Toners Serums & Facial Oils Masks & Peels Creams Bath and Body Eye Care Accessories Minis + Free Washbag FIND YOUR ROUTINE THE VOTARY STORY REVIEWS AND AWARDS Search Login CONTACT US UK/EU Store US Store Rest of the World AI 0 All taxes included for UK, USA, EU Get up to 50% off in our New Year Sale! ✨ Login ✦ ASK AI CONTACT US 0 Your Cart is Empty Continue Shopping £0 Subtotal All taxes included for UK, USA, EU. Checkout SHOP FIND YOUR ROUTINE NEW YEAR SALE"
+          },
+          "collections": {
+            "url": "https://votary.co.uk/collections",
+            "snippet": "Collections - VOTARY All taxes included for UK, USA, EU Get up to 50% off in our New Year Sale! ✨ NEW YEAR SALE MAKEUP SHOP Shop All Shop All Find Your Routine Minis + Free Washbag New Year Sale Cleansers and Toners Serums & Facial Oils Masks & Peels Creams Bath and Body Eye Care Accessories Minis + Free Washbag FIND YOUR ROUTINE THE VOTARY STORY REVIEWS AND AWARDS Search Login CONTACT US UK/EU Store US Store Rest of the World AI 0 All taxes included for UK, USA, EU Get up to 50% off in our New Year Sale! ✨ Login ✦ ASK AI CONTACT US 0 Your Cart is Empty Continue Shopping £0 Subtotal All taxes included for UK, USA, EU. Checkout SHOP FIND YOUR ROUTINE NEW YEAR SALE THE VOTARY STORY REVIEWS AND"
+          }
+        },
+        "change_flags": [
+          "homepage",
+          "products",
+          "shop",
+          "collections"
+        ]
+      },
+      "generated_at": "2026-12-22T14:49:27.058766+00:00",
+      "score": 71,
+      "score_reasons": [
+        "Contact method found",
+        "4 site page(s) captured",
+        "Site changed since last check"
+      ],
+      "has_contact": true
+    },
     {
       "brand_name": "Skin Rocks",
       "matched_query": "watchlist",
@@ -10,13 +77,13 @@
       "contact": {
         "primary_email": "store@skinrocks.com",
         "other_emails": [],
-        "contact_form_url": "https://skinrocks.com/products/the-lip-balm",
+        "contact_form_url": "https://skinrocks.com/products/digital-gift-card",
         "checked_pages": [
           "https://skinrocks.com/sitemap.xml",
-          "https://skinrocks.com/products/the-lip-balm",
           "https://skinrocks.com/products/digital-gift-card",
           "https://skinrocks.com/products/the-eye-cream",
-          "https://skinrocks.com/products/the-support-oil"
+          "https://skinrocks.com/products/the-support-oil",
+          "https://skinrocks.com/products/the-support-mask"
         ]
       },
       "site": {
@@ -31,19 +98,19 @@
         "fetched_pages": {
           "homepage": {
             "url": "https://skinrocks.com",
-            "snippet": "Skin Rocks by Caroline Hirons Skip to content Your cart is empty Continue shopping Your cart (0 items) Loading... Subtotal £0.00 Continue to Checkout Free UK next day delivery, on all orders over £50 FREE UK NEXT DAY DELIVERY 30-DAY MONEY BACK GUARANTEE SIGN UP FOR 15% OFF YOUR FIRST ORDER SUBSCRIBE AND RECEIVE FREE GIFTS INTRODUCING THE LIP BALM Where skincare meets lip care. Shop The Lip Balm Shop Shop All New in Bestsellers Minis/Travel Refills Custom Gift Set Gift Cards Category Cleanse Tone Serums/Treatment Eye Face Oil Moisturise Mask Lip Gift Sets Skin Concern Fine Lines and Wrinkles Hyperpigmentation Breakouts or Congestion Dehydration Dullness Redness or Sensitivity Texture Visible "
+            "snippet": "Skin Rocks by Caroline Hirons Skip to content Your cart is empty Continue shopping Your cart (0 items) Loading... Subtotal £0.00 Continue to Checkout Free UK next day delivery, on all orders over £50 FREE UK NEXT DAY DELIVERY 30-DAY MONEY BACK GUARANTEE SIGN UP FOR 15% OFF YOUR FIRST ORDER SUBSCRIBE AND RECEIVE FREE GIFTS Shop Shop All New in Bestsellers Minis/Travel Refills Custom Gift Set Gift Cards Category Cleanse Tone Serums/Treatment Eye Face Oil Moisturise Mask Lip Gift Sets Skin Concern Fine Lines and Wrinkles Hyperpigmentation Breakouts or Congestion Dehydration Dullness Redness or Sensitivity Texture Visible Pores Gifting The Lip Balm Offers Routine Quiz Subscriptions Stores and Fa"
           },
           "products": {
             "url": "https://skinrocks.com/products",
-            "snippet": "Collections – Skin Rocks Skip to content Your cart is empty Continue shopping Your cart (0 items) Loading... Subtotal £0.00 Continue to Checkout Free UK next day delivery, on all orders over £50 FREE UK NEXT DAY DELIVERY 30-DAY MONEY BACK GUARANTEE SIGN UP FOR 15% OFF YOUR FIRST ORDER SUBSCRIBE AND RECEIVE FREE GIFTS INTRODUCING THE LIP BALM Where skincare meets lip care. Shop The Lip Balm Shop Shop All New in Bestsellers Minis/Travel Refills Custom Gift Set Gift Cards Category Cleanse Tone Serums/Treatment Eye Face Oil Moisturise Mask Lip Gift Sets Skin Concern Fine Lines and Wrinkles Hyperpigmentation Breakouts or Congestion Dehydration Dullness Redness or Sensitivity Texture Visible Pores"
+            "snippet": "Collections – Skin Rocks Skip to content Your cart is empty Continue shopping Your cart (0 items) Loading... Subtotal £0.00 Continue to Checkout Free UK next day delivery, on all orders over £50 FREE UK NEXT DAY DELIVERY 30-DAY MONEY BACK GUARANTEE SIGN UP FOR 15% OFF YOUR FIRST ORDER SUBSCRIBE AND RECEIVE FREE GIFTS Shop Shop All New in Bestsellers Minis/Travel Refills Custom Gift Set Gift Cards Category Cleanse Tone Serums/Treatment Eye Face Oil Moisturise Mask Lip Gift Sets Skin Concern Fine Lines and Wrinkles Hyperpigmentation Breakouts or Congestion Dehydration Dullness Redness or Sensitivity Texture Visible Pores Gifting The Lip Balm Offers Routine Quiz Subscriptions Stores and Facials"
           },
           "shop": {
             "url": "https://skinrocks.com/shop",
-            "snippet": "Skin Rocks by Caroline Hirons Skip to content Your cart is empty Continue shopping Your cart (0 items) Loading... Subtotal £0.00 Continue to Checkout Free UK next day delivery, on all orders over £50 FREE UK NEXT DAY DELIVERY 30-DAY MONEY BACK GUARANTEE SIGN UP FOR 15% OFF YOUR FIRST ORDER SUBSCRIBE AND RECEIVE FREE GIFTS INTRODUCING THE LIP BALM Where skincare meets lip care. Shop The Lip Balm Shop Shop All New in Bestsellers Minis/Travel Refills Custom Gift Set Gift Cards Category Cleanse Tone Serums/Treatment Eye Face Oil Moisturise Mask Lip Gift Sets Skin Concern Fine Lines and Wrinkles Hyperpigmentation Breakouts or Congestion Dehydration Dullness Redness or Sensitivity Texture Visible "
+            "snippet": "Skin Rocks by Caroline Hirons Skip to content Your cart is empty Continue shopping Your cart (0 items) Loading... Subtotal £0.00 Continue to Checkout Free UK next day delivery, on all orders over £50 FREE UK NEXT DAY DELIVERY 30-DAY MONEY BACK GUARANTEE SIGN UP FOR 15% OFF YOUR FIRST ORDER SUBSCRIBE AND RECEIVE FREE GIFTS Shop Shop All New in Bestsellers Minis/Travel Refills Custom Gift Set Gift Cards Category Cleanse Tone Serums/Treatment Eye Face Oil Moisturise Mask Lip Gift Sets Skin Concern Fine Lines and Wrinkles Hyperpigmentation Breakouts or Congestion Dehydration Dullness Redness or Sensitivity Texture Visible Pores Gifting The Lip Balm Offers Routine Quiz Subscriptions Stores and Fa"
           },
           "collections": {
             "url": "https://skinrocks.com/collections",
-            "snippet": "Collections – Skin Rocks Skip to content Your cart is empty Continue shopping Your cart (0 items) Loading... Subtotal £0.00 Continue to Checkout Free UK next day delivery, on all orders over £50 FREE UK NEXT DAY DELIVERY 30-DAY MONEY BACK GUARANTEE SIGN UP FOR 15% OFF YOUR FIRST ORDER SUBSCRIBE AND RECEIVE FREE GIFTS INTRODUCING THE LIP BALM Where skincare meets lip care. Shop The Lip Balm Shop Shop All New in Bestsellers Minis/Travel Refills Custom Gift Set Gift Cards Category Cleanse Tone Serums/Treatment Eye Face Oil Moisturise Mask Lip Gift Sets Skin Concern Fine Lines and Wrinkles Hyperpigmentation Breakouts or Congestion Dehydration Dullness Redness or Sensitivity Texture Visible Pores"
+            "snippet": "Collections – Skin Rocks Skip to content Your cart is empty Continue shopping Your cart (0 items) Loading... Subtotal £0.00 Continue to Checkout Free UK next day delivery, on all orders over £50 FREE UK NEXT DAY DELIVERY 30-DAY MONEY BACK GUARANTEE SIGN UP FOR 15% OFF YOUR FIRST ORDER SUBSCRIBE AND RECEIVE FREE GIFTS Shop Shop All New in Bestsellers Minis/Travel Refills Custom Gift Set Gift Cards Category Cleanse Tone Serums/Treatment Eye Face Oil Moisturise Mask Lip Gift Sets Skin Concern Fine Lines and Wrinkles Hyperpigmentation Breakouts or Congestion Dehydration Dullness Redness or Sensitivity Texture Visible Pores Gifting The Lip Balm Offers Routine Quiz Subscriptions Stores and Facials"
           }
         },
         "change_flags": [
@@ -53,7 +120,7 @@
           "collections"
         ]
       },
-      "generated_at": "2026-12-21T16:40:51.715297+00:00",
+      "generated_at": "2026-12-22T14:49:45.240050+00:00",
       "score": 71,
       "score_reasons": [
         "Contact method found",
@@ -112,68 +179,7 @@
         },
         "change_flags": []
       },
-      "generated_at": "2026-12-21T16:40:19.648068+00:00",
-      "score": 51,
-      "score_reasons": [
-        "Contact method found",
-        "4 site page(s) captured"
-      ],
-      "has_contact": true
-    },
-    {
-      "brand_name": "Votary",
-      "matched_query": "watchlist",
-      "evidence_link": "",
-      "website": "https://votary.co.uk",
-      "news_mentions": [],
-      "contact": {
-        "primary_email": "sales@VOTARY.co.uk",
-        "other_emails": [
-          "aa4cacd33be28673d7e69be559ce7ad7@o4506196830715904.ingest.us.sentry.io",
-          "sales@votary.co.uk",
-          "skincare@VOTARY.co.uk",
-          "skincare@votary.co.uk"
-        ],
-        "contact_form_url": "https://votary.co.uk/stockists",
-        "checked_pages": [
-          "https://votary.co.uk/sitemap.xml",
-          "https://votary.co.uk/stockists",
-          "https://votary.co.uk/pages/contact-us",
-          "https://votary.co.uk/collections/blemish-breakout-prone",
-          "https://votary.co.uk/products/e-gift-card-uk",
-          "https://votary.co.uk/collections/best-sellers/products/cleansing-oil-rose-geranium-and-apricot"
-        ]
-      },
-      "site": {
-        "pages": {
-          "homepage": "https://votary.co.uk",
-          "products": "https://votary.co.uk/products",
-          "shop": "https://votary.co.uk/shop",
-          "collections": "https://votary.co.uk/collections",
-          "press": "https://votary.co.uk/press",
-          "journal": "https://votary.co.uk/journal"
-        },
-        "fetched_pages": {
-          "homepage": {
-            "url": "https://votary.co.uk",
-            "snippet": "VOTARY | High Performance, Plant-powered Skincare All taxes included for UK, USA, EU 20% OFF WITH CODE FESTIVE20 FREE UK EXPRESS DELIVERY CHRISTMAS SETS MAKEUP SHOP Shop All Shop All Find Your Routine Minis + Free Washbag Christmas Sets Cleansers and Toners Serums & Facial Oils Masks & Peels Creams Bath and Body Eye Care Accessories Minis + Free Washbag FIND YOUR ROUTINE THE VOTARY STORY REVIEWS AND AWARDS Search Login CONTACT US UK/EU Store US Store Rest of the World AI 0 All taxes included for UK, USA, EU 20% OFF WITH CODE FESTIVE20 FREE UK EXPRESS DELIVERY Login ✦ ASK AI CONTACT US 0 Your Cart is Empty Continue Shopping £0 Subtotal All taxes included for UK, USA, EU. Checkout SHOP FIND YO"
-          },
-          "products": {
-            "url": "https://votary.co.uk/products",
-            "snippet": "Collections - VOTARY All taxes included for UK, USA, EU 20% OFF WITH CODE FESTIVE20 FREE UK EXPRESS DELIVERY CHRISTMAS SETS MAKEUP SHOP Shop All Shop All Find Your Routine Minis + Free Washbag Christmas Sets Cleansers and Toners Serums & Facial Oils Masks & Peels Creams Bath and Body Eye Care Accessories Minis + Free Washbag FIND YOUR ROUTINE THE VOTARY STORY REVIEWS AND AWARDS Search Login CONTACT US UK/EU Store US Store Rest of the World AI 0 All taxes included for UK, USA, EU 20% OFF WITH CODE FESTIVE20 FREE UK EXPRESS DELIVERY Login ✦ ASK AI CONTACT US 0 Your Cart is Empty Continue Shopping £0 Subtotal All taxes included for UK, USA, EU. Checkout SHOP FIND YOUR ROUTINE CHRISTMAS SETS THE"
-          },
-          "shop": {
-            "url": "https://votary.co.uk/shop",
-            "snippet": "VOTARY | High Performance, Plant-powered Skincare All taxes included for UK, USA, EU 20% OFF WITH CODE FESTIVE20 FREE UK EXPRESS DELIVERY CHRISTMAS SETS MAKEUP SHOP Shop All Shop All Find Your Routine Minis + Free Washbag Christmas Sets Cleansers and Toners Serums & Facial Oils Masks & Peels Creams Bath and Body Eye Care Accessories Minis + Free Washbag FIND YOUR ROUTINE THE VOTARY STORY REVIEWS AND AWARDS Search Login CONTACT US UK/EU Store US Store Rest of the World AI 0 All taxes included for UK, USA, EU 20% OFF WITH CODE FESTIVE20 FREE UK EXPRESS DELIVERY Login ✦ ASK AI CONTACT US 0 Your Cart is Empty Continue Shopping £0 Subtotal All taxes included for UK, USA, EU. Checkout SHOP FIND YO"
-          },
-          "collections": {
-            "url": "https://votary.co.uk/collections",
-            "snippet": "Collections - VOTARY All taxes included for UK, USA, EU 20% OFF WITH CODE FESTIVE20 FREE UK EXPRESS DELIVERY CHRISTMAS SETS MAKEUP SHOP Shop All Shop All Find Your Routine Minis + Free Washbag Christmas Sets Cleansers and Toners Serums & Facial Oils Masks & Peels Creams Bath and Body Eye Care Accessories Minis + Free Washbag FIND YOUR ROUTINE THE VOTARY STORY REVIEWS AND AWARDS Search Login CONTACT US UK/EU Store US Store Rest of the World AI 0 All taxes included for UK, USA, EU 20% OFF WITH CODE FESTIVE20 FREE UK EXPRESS DELIVERY Login ✦ ASK AI CONTACT US 0 Your Cart is Empty Continue Shopping £0 Subtotal All taxes included for UK, USA, EU. Checkout SHOP FIND YOUR ROUTINE CHRISTMAS SETS THE"
-          }
-        },
-        "change_flags": []
-      },
-      "generated_at": "2026-12-21T16:40:36.224681+00:00",
+      "generated_at": "2026-12-22T14:49:09.799705+00:00",
       "score": 51,
       "score_reasons": [
         "Contact method found",
@@ -204,7 +210,7 @@
         "fetched_pages": {},
         "change_flags": []
       },
-      "generated_at": "2026-12-21T16:41:11.412197+00:00",
+      "generated_at": "2026-12-22T14:50:05.452582+00:00",
       "score": 6,
       "score_reasons": [
         "1 news mention(s)"
@@ -234,7 +240,7 @@
         "fetched_pages": {},
         "change_flags": []
       },
-      "generated_at": "2026-12-21T16:41:12.188200+00:00",
+      "generated_at": "2026-12-22T14:50:06.240922+00:00",
       "score": 6,
       "score_reasons": [
         "1 news mention(s)"
@@ -264,37 +270,7 @@
         "fetched_pages": {},
         "change_flags": []
       },
-      "generated_at": "2026-12-21T16:41:12.907270+00:00",
-      "score": 6,
-      "score_reasons": [
-        "1 news mention(s)"
-      ],
-      "has_contact": false
-    },
-    {
-      "brand_name": "Educated Mess Launches in the",
-      "matched_query": "UK beauty brand launch",
-      "evidence_link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBOVG1NZTdBaGJuRXlGUnFyZllNeVdmMzFqSTRwVVNrajBnclJDclQ5N0J4VkZYVkdqTXMtMkcyN2JjNW5yakZSMnB0d3ZBX052dnFJNlJkdmVvanZmSkNVTFhVaG9fZ1ZlUFQ4cnhwb3oxUQ?oc=5",
-      "website": "",
-      "news_mentions": [
-        {
-          "title": "Educated Mess Launches in the UK Exclusively at Cult Beauty - BeautyNewsDaily",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBOVG1NZTdBaGJuRXlGUnFyZllNeVdmMzFqSTRwVVNrajBnclJDclQ5N0J4VkZYVkdqTXMtMkcyN2JjNW5yakZSMnB0d3ZBX052dnFJNlJkdmVvanZmSkNVTFhVaG9fZ1ZlUFQ4cnhwb3oxUQ?oc=5",
-          "published": "Thu, 17 Dec 2026 13:20:27 GMT"
-        }
-      ],
-      "contact": {
-        "primary_email": "",
-        "other_emails": [],
-        "contact_form_url": "",
-        "checked_pages": []
-      },
-      "site": {
-        "pages": {},
-        "fetched_pages": {},
-        "change_flags": []
-      },
-      "generated_at": "2026-12-21T16:41:13.701046+00:00",
+      "generated_at": "2026-12-22T14:50:07.038204+00:00",
       "score": 6,
       "score_reasons": [
         "1 news mention(s)"
@@ -324,7 +300,37 @@
         "fetched_pages": {},
         "change_flags": []
       },
-      "generated_at": "2026-12-21T16:41:14.487047+00:00",
+      "generated_at": "2026-12-22T14:50:07.843257+00:00",
+      "score": 6,
+      "score_reasons": [
+        "1 news mention(s)"
+      ],
+      "has_contact": false
+    },
+    {
+      "brand_name": "Educated Mess Launches in the",
+      "matched_query": "UK beauty brand launch",
+      "evidence_link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBOVG1NZTdBaGJuRXlGUnFyZllNeVdmMzFqSTRwVVNrajBnclJDclQ5N0J4VkZYVkdqTXMtMkcyN2JjNW5yakZSMnB0d3ZBX052dnFJNlJkdmVvanZmSkNVTFhVaG9fZ1ZlUFQ4cnhwb3oxUQ?oc=5",
+      "website": "",
+      "news_mentions": [
+        {
+          "title": "Educated Mess Launches in the UK Exclusively at Cult Beauty - BeautyNewsDaily",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBOVG1NZTdBaGJuRXlGUnFyZllNeVdmMzFqSTRwVVNrajBnclJDclQ5N0J4VkZYVkdqTXMtMkcyN2JjNW5yakZSMnB0d3ZBX052dnFJNlJkdmVvanZmSkNVTFhVaG9fZ1ZlUFQ4cnhwb3oxUQ?oc=5",
+          "published": "Thu, 17 Dec 2026 13:20:27 GMT"
+        }
+      ],
+      "contact": {
+        "primary_email": "",
+        "other_emails": [],
+        "contact_form_url": "",
+        "checked_pages": []
+      },
+      "site": {
+        "pages": {},
+        "fetched_pages": {},
+        "change_flags": []
+      },
+      "generated_at": "2026-12-22T14:50:08.631977+00:00",
       "score": 6,
       "score_reasons": [
         "1 news mention(s)"
@@ -354,7 +360,7 @@
         "fetched_pages": {},
         "change_flags": []
       },
-      "generated_at": "2026-12-21T16:41:15.263266+00:00",
+      "generated_at": "2026-12-22T14:50:09.430395+00:00",
       "score": 6,
       "score_reasons": [
         "1 news mention(s)"
@@ -384,37 +390,7 @@
         "fetched_pages": {},
         "change_flags": []
       },
-      "generated_at": "2026-12-21T16:41:16.006942+00:00",
-      "score": 6,
-      "score_reasons": [
-        "1 news mention(s)"
-      ],
-      "has_contact": false
-    },
-    {
-      "brand_name": "All the Beauty Retail Expansions",
-      "matched_query": "UK beauty brand launch",
-      "evidence_link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbVJ3VDlNZXByb0ppQ1JGTzNUUmpETWY1ZWFrbVlvcUNGN2FnV3JtLW1xNE9ZdF81b3VYWEVDSl93RE85VlFQWjdYSXZmTTRCYm5FWThTX0ctamVRRUp3YnNGbDRHbnBUbFhLeXBLQjdkWlpYUzcxTEpHUTRFNk9JRXByWTJRSDNxZ3hoRXZfaWdzYmg5dVRwaTdBeHNoaTNjSFl1Zk4wWGI?oc=5",
-      "website": "",
-      "news_mentions": [
-        {
-          "title": "All the Beauty Retail Expansions of 2026 - WWD",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbVJ3VDlNZXByb0ppQ1JGTzNUUmpETWY1ZWFrbVlvcUNGN2FnV3JtLW1xNE9ZdF81b3VYWEVDSl93RE85VlFQWjdYSXZmTTRCYm5FWThTX0ctamVRRUp3YnNGbDRHbnBUbFhLeXBLQjdkWlpYUzcxTEpHUTRFNk9JRXByWTJRSDNxZ3hoRXZfaWdzYmg5dVRwaTdBeHNoaTNjSFl1Zk4wWGI?oc=5",
-          "published": "Tue, 15 Dec 2026 08:00:00 GMT"
-        }
-      ],
-      "contact": {
-        "primary_email": "",
-        "other_emails": [],
-        "contact_form_url": "",
-        "checked_pages": []
-      },
-      "site": {
-        "pages": {},
-        "fetched_pages": {},
-        "change_flags": []
-      },
-      "generated_at": "2026-12-21T16:41:16.785733+00:00",
+      "generated_at": "2026-12-22T14:50:10.185895+00:00",
       "score": 6,
       "score_reasons": [
         "1 news mention(s)"
@@ -444,7 +420,7 @@
         "fetched_pages": {},
         "change_flags": []
       },
-      "generated_at": "2026-12-21T16:41:17.642949+00:00",
+      "generated_at": "2026-12-22T14:50:11.026847+00:00",
       "score": 6,
       "score_reasons": [
         "1 news mention(s)"
@@ -474,7 +450,37 @@
         "fetched_pages": {},
         "change_flags": []
       },
-      "generated_at": "2026-12-21T16:41:18.372391+00:00",
+      "generated_at": "2026-12-22T14:50:11.823854+00:00",
+      "score": 6,
+      "score_reasons": [
+        "1 news mention(s)"
+      ],
+      "has_contact": false
+    },
+    {
+      "brand_name": "Beauty Retail Expansion 2026: New",
+      "matched_query": "UK beauty brand launch",
+      "evidence_link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMm1nWEwySnRXSUU5dVJ3b1dZSDJuZndCd2NUX2N2ZUdwY0xVbGxlSEM3cm1WbWN0YUwtNUVvZHR5bHVFVGdwN1o4LVdPazhDVm1sbV9TY2pTMFN6djJkeFV2SnkzR19BMmJ1ZmZFSnRySFJqNDZkbmtEQm05MmZwWFZpZVZ3SVk?oc=5",
+      "website": "",
+      "news_mentions": [
+        {
+          "title": "Beauty Retail Expansion 2026: New Brand Launches at Ulta Beauty, Sephora, Target, and SpaceNK - BeautyMatter",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMm1nWEwySnRXSUU5dVJ3b1dZSDJuZndCd2NUX2N2ZUdwY0xVbGxlSEM3cm1WbWN0YUwtNUVvZHR5bHVFVGdwN1o4LVdPazhDVm1sbV9TY2pTMFN6djJkeFV2SnkzR19BMmJ1ZmZFSnRySFJqNDZkbmtEQm05MmZwWFZpZVZ3SVk?oc=5",
+          "published": "Tue, 20 Oct 2026 07:00:00 GMT"
+        }
+      ],
+      "contact": {
+        "primary_email": "",
+        "other_emails": [],
+        "contact_form_url": "",
+        "checked_pages": []
+      },
+      "site": {
+        "pages": {},
+        "fetched_pages": {},
+        "change_flags": []
+      },
+      "generated_at": "2026-12-22T14:50:12.559303+00:00",
       "score": 6,
       "score_reasons": [
         "1 news mention(s)"
@@ -504,7 +510,7 @@
         "fetched_pages": {},
         "change_flags": []
       },
-      "generated_at": "2026-12-21T16:41:19.403982+00:00",
+      "generated_at": "2026-12-22T14:50:13.331308+00:00",
       "score": 6,
       "score_reasons": [
         "1 news mention(s)"
@@ -534,187 +540,7 @@
         "fetched_pages": {},
         "change_flags": []
       },
-      "generated_at": "2026-12-21T16:41:20.108857+00:00",
-      "score": 6,
-      "score_reasons": [
-        "1 news mention(s)"
-      ],
-      "has_contact": false
-    },
-    {
-      "brand_name": "Prada Beauty teases VIP performer",
-      "matched_query": "London beauty brand launch",
-      "evidence_link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWW1OTFhtMXhqSXJjcHpRYVhndjFkLUgtcUg3MmZPYVNOb1hsM1dNSC1pLWtzX0RSUHYzZ09MSm05WDZEcDZraUdIU3I5RVMyX2tIMG1EaWEzZHFQX0RpbXJJdUFWQnpCNnF1ZVVyemVPaC0tcHVsVVpVcUZjSF9vc2hyQllRZFNPbUJZNzlpTQ?oc=5",
-      "website": "",
-      "news_mentions": [
-        {
-          "title": "Prada Beauty teases VIP performer for Prada Piano pop-up in London - Cosmetics Business",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWW1OTFhtMXhqSXJjcHpRYVhndjFkLUgtcUg3MmZPYVNOb1hsM1dNSC1pLWtzX0RSUHYzZ09MSm05WDZEcDZraUdIU3I5RVMyX2tIMG1EaWEzZHFQX0RpbXJJdUFWQnpCNnF1ZVVyemVPaC0tcHVsVVpVcUZjSF9vc2hyQllRZFNPbUJZNzlpTQ?oc=5",
-          "published": "Fri, 27 Nov 2026 08:00:00 GMT"
-        }
-      ],
-      "contact": {
-        "primary_email": "",
-        "other_emails": [],
-        "contact_form_url": "",
-        "checked_pages": []
-      },
-      "site": {
-        "pages": {},
-        "fetched_pages": {},
-        "change_flags": []
-      },
-      "generated_at": "2026-12-21T16:41:20.822939+00:00",
-      "score": 6,
-      "score_reasons": [
-        "1 news mention(s)"
-      ],
-      "has_contact": false
-    },
-    {
-      "brand_name": "Meet the world-class brands exhibiting",
-      "matched_query": "London beauty brand launch",
-      "evidence_link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTFJ3WGlUenZoM1lUNms2UVVOLThfRlhtRXc1bVBwdEwwb0o0Y25XMGhXU2I2LTJQMk5UM3Qyb0dhUGxibnJxSXQyR1NBT1BvOVotMFpkU3lNQmVoVHdVcTJLcUV4T1Bsa2RMZ3B5eXBqQk5hOENSaGw4WmR4NjRYS2wtbWo2QVhfa1RQcmVOa3ZzUjlISFBXaUZ2Nk5IVlRGTEpuaWxZM0ZkZw?oc=5",
-      "website": "",
-      "news_mentions": [
-        {
-          "title": "Meet the world-class brands exhibiting at Professional Beauty London 2026 - Professional Beauty",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTFJ3WGlUenZoM1lUNms2UVVOLThfRlhtRXc1bVBwdEwwb0o0Y25XMGhXU2I2LTJQMk5UM3Qyb0dhUGxibnJxSXQyR1NBT1BvOVotMFpkU3lNQmVoVHdVcTJLcUV4T1Bsa2RMZ3B5eXBqQk5hOENSaGw4WmR4NjRYS2wtbWo2QVhfa1RQcmVOa3ZzUjlISFBXaUZ2Nk5IVlRGTEpuaWxZM0ZkZw?oc=5",
-          "published": "Mon, 21 Sep 2026 07:00:00 GMT"
-        }
-      ],
-      "contact": {
-        "primary_email": "",
-        "other_emails": [],
-        "contact_form_url": "",
-        "checked_pages": []
-      },
-      "site": {
-        "pages": {},
-        "fetched_pages": {},
-        "change_flags": []
-      },
-      "generated_at": "2026-12-21T16:41:21.553300+00:00",
-      "score": 6,
-      "score_reasons": [
-        "1 news mention(s)"
-      ],
-      "has_contact": false
-    },
-    {
-      "brand_name": "Margaret Dabbs London to unveil",
-      "matched_query": "London beauty brand launch",
-      "evidence_link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbHBuZU0xNEZrem5LMFFSVU02N3BTa0FxaU5rR2xLMXRVZldWY3JhczU5bFBnOVZCbmtSZ1IxcEdndjlMV0JJdENDbjJMSWJzS2xic0ZxRERxZkNLZlJ4NEdZOGpKYTJhNU5xTWsyWnV3TjRxbEtHMWJaZzdBVHRpeFAyd0lyZ2JpWmlOUG9PYW11VThnMkNOT0hHSWZESWFZVk1OQnZGZGZIclpaNERmZTlMZGNRZFBYR29HWHVURkUtOVEySVE?oc=5",
-      "website": "",
-      "news_mentions": [
-        {
-          "title": "Margaret Dabbs London to unveil beauty launches at TFWA Cannes 2026 - DFNI",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbHBuZU0xNEZrem5LMFFSVU02N3BTa0FxaU5rR2xLMXRVZldWY3JhczU5bFBnOVZCbmtSZ1IxcEdndjlMV0JJdENDbjJMSWJzS2xic0ZxRERxZkNLZlJ4NEdZOGpKYTJhNU5xTWsyWnV3TjRxbEtHMWJaZzdBVHRpeFAyd0lyZ2JpWmlOUG9PYW11VThnMkNOT0hHSWZESWFZVk1OQnZGZGZIclpaNERmZTlMZGNRZFBYR29HWHVURkUtOVEySVE?oc=5",
-          "published": "Thu, 24 Sep 2026 07:00:00 GMT"
-        }
-      ],
-      "contact": {
-        "primary_email": "",
-        "other_emails": [],
-        "contact_form_url": "",
-        "checked_pages": []
-      },
-      "site": {
-        "pages": {},
-        "fetched_pages": {},
-        "change_flags": []
-      },
-      "generated_at": "2026-12-21T16:41:22.279531+00:00",
-      "score": 6,
-      "score_reasons": [
-        "1 news mention(s)"
-      ],
-      "has_contact": false
-    },
-    {
-      "brand_name": "Katrina Kaif in London celebrating",
-      "matched_query": "London beauty brand launch",
-      "evidence_link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWHhvdEFwTjVjQ3Bnc0hQSUdhbFZ5WWFpUXlWNGNkMnNKNlNqM1JPMDBoOS1mdFgxV0RjcVk1NHBtUE1uMVhRbEZVVkFHYkVGcDllTUJJSlNwX25mQjh2b2hVdXRsM090a1VqMjc0MmliWHBYSXRnMWFSM00xYUxYTndtVi04Vk9yUFdNY2RGeDlYRUFhVlE?oc=5",
-      "website": "",
-      "news_mentions": [
-        {
-          "title": "Katrina Kaif in London celebrating Kay Beauty’s First Year in the UK - BollySpice",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWHhvdEFwTjVjQ3Bnc0hQSUdhbFZ5WWFpUXlWNGNkMnNKNlNqM1JPMDBoOS1mdFgxV0RjcVk1NHBtUE1uMVhRbEZVVkFHYkVGcDllTUJJSlNwX25mQjh2b2hVdXRsM090a1VqMjc0MmliWHBYSXRnMWFSM00xYUxYTndtVi04Vk9yUFdNY2RGeDlYRUFhVlE?oc=5",
-          "published": "Sat, 10 Oct 2026 07:00:00 GMT"
-        }
-      ],
-      "contact": {
-        "primary_email": "",
-        "other_emails": [],
-        "contact_form_url": "",
-        "checked_pages": []
-      },
-      "site": {
-        "pages": {},
-        "fetched_pages": {},
-        "change_flags": []
-      },
-      "generated_at": "2026-12-21T16:41:23.379226+00:00",
-      "score": 6,
-      "score_reasons": [
-        "1 news mention(s)"
-      ],
-      "has_contact": false
-    },
-    {
-      "brand_name": "20 British Beauty Brands The",
-      "matched_query": "London beauty brand launch",
-      "evidence_link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOT2VETVJydmFPVjZJbF81WmtpQ2F3MEdMSUY2TGp3V1NFeHE4Y1JLVF9GWjhyanVFUGxkaDZRRDBkSEdxRlpiNWxDbHBfemk5Wm1MZ3ltLW8yOS1nQW9vVE8tODFNa0N3WEhwUlh0NTBGY184MUNKVWJZaGlDcW5CYldzYnZ4VS1ERkE?oc=5",
-      "website": "",
-      "news_mentions": [
-        {
-          "title": "20 British Beauty Brands The C&TH Editors Love - Country and Town House",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOT2VETVJydmFPVjZJbF81WmtpQ2F3MEdMSUY2TGp3V1NFeHE4Y1JLVF9GWjhyanVFUGxkaDZRRDBkSEdxRlpiNWxDbHBfemk5Wm1MZ3ltLW8yOS1nQW9vVE8tODFNa0N3WEhwUlh0NTBGY184MUNKVWJZaGlDcW5CYldzYnZ4VS1ERkE?oc=5",
-          "published": "Wed, 20 May 2026 16:07:23 GMT"
-        }
-      ],
-      "contact": {
-        "primary_email": "",
-        "other_emails": [],
-        "contact_form_url": "",
-        "checked_pages": []
-      },
-      "site": {
-        "pages": {},
-        "fetched_pages": {},
-        "change_flags": []
-      },
-      "generated_at": "2026-12-21T16:41:24.145185+00:00",
-      "score": 6,
-      "score_reasons": [
-        "1 news mention(s)"
-      ],
-      "has_contact": false
-    },
-    {
-      "brand_name": "Skin Rocks spotlights latest launch",
-      "matched_query": "London beauty brand launch",
-      "evidence_link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSlRxbHBLVjVxQzRyVm4tNnpKV0tPdFlmWUJJQlZad1BSZUo5TDl4ZHF3ZndrRU10ZFBxMGxaaUxXUEdTbEhaejZRdXY4eHpZNVQwQmtTMTd5QmgxUzhIYWw2ei1lN0dHZTFkd3ZZMG9HVWtmRDJrcTBWOV91SXh0cUt6VkY2QWNCRF9qMkJ3?oc=5",
-      "website": "",
-      "news_mentions": [
-        {
-          "title": "Skin Rocks spotlights latest launch with pop-up in London - TheIndustry.beauty",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSlRxbHBLVjVxQzRyVm4tNnpKV0tPdFlmWUJJQlZad1BSZUo5TDl4ZHF3ZndrRU10ZFBxMGxaaUxXUEdTbEhaejZRdXY4eHpZNVQwQmtTMTd5QmgxUzhIYWw2ei1lN0dHZTFkd3ZZMG9HVWtmRDJrcTBWOV91SXh0cUt6VkY2QWNCRF9qMkJ3?oc=5",
-          "published": "Tue, 28 Apr 2026 07:00:00 GMT"
-        }
-      ],
-      "contact": {
-        "primary_email": "",
-        "other_emails": [],
-        "contact_form_url": "",
-        "checked_pages": []
-      },
-      "site": {
-        "pages": {},
-        "fetched_pages": {},
-        "change_flags": []
-      },
-      "generated_at": "2026-12-21T16:41:24.929144+00:00",
+      "generated_at": "2026-12-22T14:50:14.172030+00:00",
       "score": 6,
       "score_reasons": [
         "1 news mention(s)"
@@ -744,7 +570,37 @@
         "fetched_pages": {},
         "change_flags": []
       },
-      "generated_at": "2026-12-21T16:41:25.639209+00:00",
+      "generated_at": "2026-12-22T14:50:14.978160+00:00",
+      "score": 6,
+      "score_reasons": [
+        "1 news mention(s)"
+      ],
+      "has_contact": false
+    },
+    {
+      "brand_name": "Meet the world-class brands exhibiting",
+      "matched_query": "London beauty brand launch",
+      "evidence_link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTFJ3WGlUenZoM1lUNms2UVVOLThfRlhtRXc1bVBwdEwwb0o0Y25XMGhXU2I2LTJQMk5UM3Qyb0dhUGxibnJxSXQyR1NBT1BvOVotMFpkU3lNQmVoVHdVcTJLcUV4T1Bsa2RMZ3B5eXBqQk5hOENSaGw4WmR4NjRYS2wtbWo2QVhfa1RQcmVOa3ZzUjlISFBXaUZ2Nk5IVlRGTEpuaWxZM0ZkZw?oc=5",
+      "website": "",
+      "news_mentions": [
+        {
+          "title": "Meet the world-class brands exhibiting at Professional Beauty London 2026 - Professional Beauty",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTFJ3WGlUenZoM1lUNms2UVVOLThfRlhtRXc1bVBwdEwwb0o0Y25XMGhXU2I2LTJQMk5UM3Qyb0dhUGxibnJxSXQyR1NBT1BvOVotMFpkU3lNQmVoVHdVcTJLcUV4T1Bsa2RMZ3B5eXBqQk5hOENSaGw4WmR4NjRYS2wtbWo2QVhfa1RQcmVOa3ZzUjlISFBXaUZ2Nk5IVlRGTEpuaWxZM0ZkZw?oc=5",
+          "published": "Mon, 21 Sep 2026 07:00:00 GMT"
+        }
+      ],
+      "contact": {
+        "primary_email": "",
+        "other_emails": [],
+        "contact_form_url": "",
+        "checked_pages": []
+      },
+      "site": {
+        "pages": {},
+        "fetched_pages": {},
+        "change_flags": []
+      },
+      "generated_at": "2026-12-22T14:50:15.766401+00:00",
       "score": 6,
       "score_reasons": [
         "1 news mention(s)"
@@ -774,7 +630,157 @@
         "fetched_pages": {},
         "change_flags": []
       },
-      "generated_at": "2026-12-21T16:41:26.538930+00:00",
+      "generated_at": "2026-12-22T14:50:16.482380+00:00",
+      "score": 6,
+      "score_reasons": [
+        "1 news mention(s)"
+      ],
+      "has_contact": false
+    },
+    {
+      "brand_name": "Katrina Kaif in London celebrating",
+      "matched_query": "London beauty brand launch",
+      "evidence_link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWHhvdEFwTjVjQ3Bnc0hQSUdhbFZ5WWFpUXlWNGNkMnNKNlNqM1JPMDBoOS1mdFgxV0RjcVk1NHBtUE1uMVhRbEZVVkFHYkVGcDllTUJJSlNwX25mQjh2b2hVdXRsM090a1VqMjc0MmliWHBYSXRnMWFSM00xYUxYTndtVi04Vk9yUFdNY2RGeDlYRUFhVlE?oc=5",
+      "website": "",
+      "news_mentions": [
+        {
+          "title": "Katrina Kaif in London celebrating Kay Beauty’s First Year in the UK - BollySpice",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWHhvdEFwTjVjQ3Bnc0hQSUdhbFZ5WWFpUXlWNGNkMnNKNlNqM1JPMDBoOS1mdFgxV0RjcVk1NHBtUE1uMVhRbEZVVkFHYkVGcDllTUJJSlNwX25mQjh2b2hVdXRsM090a1VqMjc0MmliWHBYSXRnMWFSM00xYUxYTndtVi04Vk9yUFdNY2RGeDlYRUFhVlE?oc=5",
+          "published": "Sat, 10 Oct 2026 07:00:00 GMT"
+        }
+      ],
+      "contact": {
+        "primary_email": "",
+        "other_emails": [],
+        "contact_form_url": "",
+        "checked_pages": []
+      },
+      "site": {
+        "pages": {},
+        "fetched_pages": {},
+        "change_flags": []
+      },
+      "generated_at": "2026-12-22T14:50:17.239366+00:00",
+      "score": 6,
+      "score_reasons": [
+        "1 news mention(s)"
+      ],
+      "has_contact": false
+    },
+    {
+      "brand_name": "20 British Beauty Brands The",
+      "matched_query": "London beauty brand launch",
+      "evidence_link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOT2VETVJydmFPVjZJbF81WmtpQ2F3MEdMSUY2TGp3V1NFeHE4Y1JLVF9GWjhyanVFUGxkaDZRRDBkSEdxRlpiNWxDbHBfemk5Wm1MZ3ltLW8yOS1nQW9vVE8tODFNa0N3WEhwUlh0NTBGY184MUNKVWJZaGlDcW5CYldzYnZ4VS1ERkE?oc=5",
+      "website": "",
+      "news_mentions": [
+        {
+          "title": "20 British Beauty Brands The C&TH Editors Love - Country and Town House",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOT2VETVJydmFPVjZJbF81WmtpQ2F3MEdMSUY2TGp3V1NFeHE4Y1JLVF9GWjhyanVFUGxkaDZRRDBkSEdxRlpiNWxDbHBfemk5Wm1MZ3ltLW8yOS1nQW9vVE8tODFNa0N3WEhwUlh0NTBGY184MUNKVWJZaGlDcW5CYldzYnZ4VS1ERkE?oc=5",
+          "published": "Wed, 20 May 2026 16:07:23 GMT"
+        }
+      ],
+      "contact": {
+        "primary_email": "",
+        "other_emails": [],
+        "contact_form_url": "",
+        "checked_pages": []
+      },
+      "site": {
+        "pages": {},
+        "fetched_pages": {},
+        "change_flags": []
+      },
+      "generated_at": "2026-12-22T14:50:18.017465+00:00",
+      "score": 6,
+      "score_reasons": [
+        "1 news mention(s)"
+      ],
+      "has_contact": false
+    },
+    {
+      "brand_name": "Skin Rocks spotlights latest launch",
+      "matched_query": "London beauty brand launch",
+      "evidence_link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSlRxbHBLVjVxQzRyVm4tNnpKV0tPdFlmWUJJQlZad1BSZUo5TDl4ZHF3ZndrRU10ZFBxMGxaaUxXUEdTbEhaejZRdXY4eHpZNVQwQmtTMTd5QmgxUzhIYWw2ei1lN0dHZTFkd3ZZMG9HVWtmRDJrcTBWOV91SXh0cUt6VkY2QWNCRF9qMkJ3?oc=5",
+      "website": "",
+      "news_mentions": [
+        {
+          "title": "Skin Rocks spotlights latest launch with pop-up in London - TheIndustry.beauty",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSlRxbHBLVjVxQzRyVm4tNnpKV0tPdFlmWUJJQlZad1BSZUo5TDl4ZHF3ZndrRU10ZFBxMGxaaUxXUEdTbEhaejZRdXY4eHpZNVQwQmtTMTd5QmgxUzhIYWw2ei1lN0dHZTFkd3ZZMG9HVWtmRDJrcTBWOV91SXh0cUt6VkY2QWNCRF9qMkJ3?oc=5",
+          "published": "Tue, 28 Apr 2026 07:00:00 GMT"
+        }
+      ],
+      "contact": {
+        "primary_email": "",
+        "other_emails": [],
+        "contact_form_url": "",
+        "checked_pages": []
+      },
+      "site": {
+        "pages": {},
+        "fetched_pages": {},
+        "change_flags": []
+      },
+      "generated_at": "2026-12-22T14:50:18.861520+00:00",
+      "score": 6,
+      "score_reasons": [
+        "1 news mention(s)"
+      ],
+      "has_contact": false
+    },
+    {
+      "brand_name": "Prada Beauty teases VIP performer",
+      "matched_query": "London beauty brand launch",
+      "evidence_link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWW1OTFhtMXhqSXJjcHpRYVhndjFkLUgtcUg3MmZPYVNOb1hsM1dNSC1pLWtzX0RSUHYzZ09MSm05WDZEcDZraUdIU3I5RVMyX2tIMG1EaWEzZHFQX0RpbXJJdUFWQnpCNnF1ZVVyemVPaC0tcHVsVVpVcUZjSF9vc2hyQllRZFNPbUJZNzlpTQ?oc=5",
+      "website": "",
+      "news_mentions": [
+        {
+          "title": "Prada Beauty teases VIP performer for Prada Piano pop-up in London - Cosmetics Business",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWW1OTFhtMXhqSXJjcHpRYVhndjFkLUgtcUg3MmZPYVNOb1hsM1dNSC1pLWtzX0RSUHYzZ09MSm05WDZEcDZraUdIU3I5RVMyX2tIMG1EaWEzZHFQX0RpbXJJdUFWQnpCNnF1ZVVyemVPaC0tcHVsVVpVcUZjSF9vc2hyQllRZFNPbUJZNzlpTQ?oc=5",
+          "published": "Fri, 27 Nov 2026 08:00:00 GMT"
+        }
+      ],
+      "contact": {
+        "primary_email": "",
+        "other_emails": [],
+        "contact_form_url": "",
+        "checked_pages": []
+      },
+      "site": {
+        "pages": {},
+        "fetched_pages": {},
+        "change_flags": []
+      },
+      "generated_at": "2026-12-22T14:50:19.696778+00:00",
+      "score": 6,
+      "score_reasons": [
+        "1 news mention(s)"
+      ],
+      "has_contact": false
+    },
+    {
+      "brand_name": "All the Beauty Retail Expansions",
+      "matched_query": "London beauty brand launch",
+      "evidence_link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbVJ3VDlNZXByb0ppQ1JGTzNUUmpETWY1ZWFrbVlvcUNGN2FnV3JtLW1xNE9ZdF81b3VYWEVDSl93RE85VlFQWjdYSXZmTTRCYm5FWThTX0ctamVRRUp3YnNGbDRHbnBUbFhLeXBLQjdkWlpYUzcxTEpHUTRFNk9JRXByWTJRSDNxZ3hoRXZfaWdzYmg5dVRwaTdBeHNoaTNjSFl1Zk4wWGI?oc=5",
+      "website": "",
+      "news_mentions": [
+        {
+          "title": "All the Beauty Retail Expansions of 2026 - WWD",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbVJ3VDlNZXByb0ppQ1JGTzNUUmpETWY1ZWFrbVlvcUNGN2FnV3JtLW1xNE9ZdF81b3VYWEVDSl93RE85VlFQWjdYSXZmTTRCYm5FWThTX0ctamVRRUp3YnNGbDRHbnBUbFhLeXBLQjdkWlpYUzcxTEpHUTRFNk9JRXByWTJRSDNxZ3hoRXZfaWdzYmg5dVRwaTdBeHNoaTNjSFl1Zk4wWGI?oc=5",
+          "published": "Tue, 15 Dec 2026 08:00:00 GMT"
+        }
+      ],
+      "contact": {
+        "primary_email": "",
+        "other_emails": [],
+        "contact_form_url": "",
+        "checked_pages": []
+      },
+      "site": {
+        "pages": {},
+        "fetched_pages": {},
+        "change_flags": []
+      },
+      "generated_at": "2026-12-22T14:50:20.467589+00:00",
       "score": 6,
       "score_reasons": [
         "1 news mention(s)"
@@ -804,7 +810,7 @@
         "fetched_pages": {},
         "change_flags": []
       },
-      "generated_at": "2026-12-21T16:41:27.439262+00:00",
+      "generated_at": "2026-12-22T14:50:21.283378+00:00",
       "score": 6,
       "score_reasons": [
         "1 news mention(s)"
@@ -834,7 +840,37 @@
         "fetched_pages": {},
         "change_flags": []
       },
-      "generated_at": "2026-12-21T16:41:28.168702+00:00",
+      "generated_at": "2026-12-22T14:50:22.075957+00:00",
+      "score": 6,
+      "score_reasons": [
+        "1 news mention(s)"
+      ],
+      "has_contact": false
+    },
+    {
+      "brand_name": "Exclusive: Jo Malone London expands",
+      "matched_query": "London beauty brand launch",
+      "evidence_link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNamtEZlVtMEpYc2Z0NGlTcUJacm1IRjRoc2pNeGQ2Q19XZlR1dFcxU2RGVWhhQ2J6X3FIVTF5cm9iVS1vdk9nQkdJUkVWSEhwZ1EzMVdIcEk3Mnp0VXBVSWtiNS10Q0VnUV9JVUNfZjl2NDNjekxoYmp2YjJ6RlpLRUZR?oc=5",
+      "website": "",
+      "news_mentions": [
+        {
+          "title": "Exclusive: Jo Malone London expands retail footprint with Boots launch and unveils new collection - Cosmetics Business",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNamtEZlVtMEpYc2Z0NGlTcUJacm1IRjRoc2pNeGQ2Q19XZlR1dFcxU2RGVWhhQ2J6X3FIVTF5cm9iVS1vdk9nQkdJUkVWSEhwZ1EzMVdIcEk3Mnp0VXBVSWtiNS10Q0VnUV9JVUNfZjl2NDNjekxoYmp2YjJ6RlpLRUZR?oc=5",
+          "published": "Tue, 04 Aug 2026 07:00:00 GMT"
+        }
+      ],
+      "contact": {
+        "primary_email": "",
+        "other_emails": [],
+        "contact_form_url": "",
+        "checked_pages": []
+      },
+      "site": {
+        "pages": {},
+        "fetched_pages": {},
+        "change_flags": []
+      },
+      "generated_at": "2026-12-22T14:50:22.825800+00:00",
       "score": 6,
       "score_reasons": [
         "1 news mention(s)"
@@ -864,37 +900,7 @@
         "fetched_pages": {},
         "change_flags": []
       },
-      "generated_at": "2026-12-21T16:41:28.990260+00:00",
-      "score": 6,
-      "score_reasons": [
-        "1 news mention(s)"
-      ],
-      "has_contact": false
-    },
-    {
-      "brand_name": "I test beauty products for",
-      "matched_query": "new beauty brand UK",
-      "evidence_link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE54c0syNzdGUWd4a2VMT21wM25ZNUthZDNtZ2Z4RWNyMnRfdWxSeVpzU1dMQ3ZkR2RjeHNsQU1iRzFxd1daX2Q5NmF4bUFad1FWOEN2TW1pMEU2T1g5aS1pbXdjQ1V4WmVJUndhSkVMTTk0RDBNN1JMeklMQk0wQQ?oc=5",
-      "website": "",
-      "news_mentions": [
-        {
-          "title": "“I test beauty products for a living, and these are the 25 best buys I’ve discovered so far this year” - Stylist",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE54c0syNzdGUWd4a2VMT21wM25ZNUthZDNtZ2Z4RWNyMnRfdWxSeVpzU1dMQ3ZkR2RjeHNsQU1iRzFxd1daX2Q5NmF4bUFad1FWOEN2TW1pMEU2T1g5aS1pbXdjQ1V4WmVJUndhSkVMTTk0RDBNN1JMeklMQk0wQQ?oc=5",
-          "published": "Fri, 21 Aug 2026 07:00:00 GMT"
-        }
-      ],
-      "contact": {
-        "primary_email": "",
-        "other_emails": [],
-        "contact_form_url": "",
-        "checked_pages": []
-      },
-      "site": {
-        "pages": {},
-        "fetched_pages": {},
-        "change_flags": []
-      },
-      "generated_at": "2026-12-21T16:41:29.840216+00:00",
+      "generated_at": "2026-12-22T14:50:23.651102+00:00",
       "score": 6,
       "score_reasons": [
         "1 news mention(s)"
@@ -924,7 +930,7 @@
         "fetched_pages": {},
         "change_flags": []
       },
-      "generated_at": "2026-12-21T16:41:30.645611+00:00",
+      "generated_at": "2026-12-22T14:50:24.397775+00:00",
       "score": 6,
       "score_reasons": [
         "1 news mention(s)"
@@ -932,15 +938,15 @@
       "has_contact": false
     },
     {
-      "brand_name": "Rochelle Humes on building beauty",
+      "brand_name": "I test beauty products for",
       "matched_query": "new beauty brand UK",
-      "evidence_link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM0dLdktMUmV5akxIMmZXRlRGRnpEZVZ1c1REeEN3Qlh2QVQyRnNZS1Z2cGtaaC1SUDZRbDB5S1lNbGdNem5pTmdQandqZk5idHBjWnZGeGdjSmN6Z0NYVkpJY2ducWtyYnZ3d1hPc1ZpcERTZURxSlZicDBzWThMcGRiOWU?oc=5",
+      "evidence_link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE54c0syNzdGUWd4a2VMT21wM25ZNUthZDNtZ2Z4RWNyMnRfdWxSeVpzU1dMQ3ZkR2RjeHNsQU1iRzFxd1daX2Q5NmF4bUFad1FWOEN2TW1pMEU2T1g5aS1pbXdjQ1V4WmVJUndhSkVMTTk0RDBNN1JMeklMQk0wQQ?oc=5",
       "website": "",
       "news_mentions": [
         {
-          "title": "Rochelle Humes on building beauty brand Eulah and standing out in a crowded market - Professional Beauty",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM0dLdktMUmV5akxIMmZXRlRGRnpEZVZ1c1REeEN3Qlh2QVQyRnNZS1Z2cGtaaC1SUDZRbDB5S1lNbGdNem5pTmdQandqZk5idHBjWnZGeGdjSmN6Z0NYVkpJY2ducWtyYnZ3d1hPc1ZpcERTZURxSlZicDBzWThMcGRiOWU?oc=5",
-          "published": "Mon, 07 Dec 2026 08:00:00 GMT"
+          "title": "“I test beauty products for a living, and these are the 25 best buys I’ve discovered so far this year” - Stylist",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE54c0syNzdGUWd4a2VMT21wM25ZNUthZDNtZ2Z4RWNyMnRfdWxSeVpzU1dMQ3ZkR2RjeHNsQU1iRzFxd1daX2Q5NmF4bUFad1FWOEN2TW1pMEU2T1g5aS1pbXdjQ1V4WmVJUndhSkVMTTk0RDBNN1JMeklMQk0wQQ?oc=5",
+          "published": "Fri, 21 Aug 2026 07:00:00 GMT"
         }
       ],
       "contact": {
@@ -954,7 +960,7 @@
         "fetched_pages": {},
         "change_flags": []
       },
-      "generated_at": "2026-12-21T16:41:31.350912+00:00",
+      "generated_at": "2026-12-22T14:50:25.203418+00:00",
       "score": 6,
       "score_reasons": [
         "1 news mention(s)"
@@ -984,7 +990,67 @@
         "fetched_pages": {},
         "change_flags": []
       },
-      "generated_at": "2026-12-21T16:41:32.065111+00:00",
+      "generated_at": "2026-12-22T14:50:25.983294+00:00",
+      "score": 6,
+      "score_reasons": [
+        "1 news mention(s)"
+      ],
+      "has_contact": false
+    },
+    {
+      "brand_name": "Rochelle Humes on building beauty",
+      "matched_query": "new beauty brand UK",
+      "evidence_link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM0dLdktMUmV5akxIMmZXRlRGRnpEZVZ1c1REeEN3Qlh2QVQyRnNZS1Z2cGtaaC1SUDZRbDB5S1lNbGdNem5pTmdQandqZk5idHBjWnZGeGdjSmN6Z0NYVkpJY2ducWtyYnZ3d1hPc1ZpcERTZURxSlZicDBzWThMcGRiOWU?oc=5",
+      "website": "",
+      "news_mentions": [
+        {
+          "title": "Rochelle Humes on building beauty brand Eulah and standing out in a crowded market - Professional Beauty",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM0dLdktMUmV5akxIMmZXRlRGRnpEZVZ1c1REeEN3Qlh2QVQyRnNZS1Z2cGtaaC1SUDZRbDB5S1lNbGdNem5pTmdQandqZk5idHBjWnZGeGdjSmN6Z0NYVkpJY2ducWtyYnZ3d1hPc1ZpcERTZURxSlZicDBzWThMcGRiOWU?oc=5",
+          "published": "Mon, 07 Dec 2026 08:00:00 GMT"
+        }
+      ],
+      "contact": {
+        "primary_email": "",
+        "other_emails": [],
+        "contact_form_url": "",
+        "checked_pages": []
+      },
+      "site": {
+        "pages": {},
+        "fetched_pages": {},
+        "change_flags": []
+      },
+      "generated_at": "2026-12-22T14:50:26.796843+00:00",
+      "score": 6,
+      "score_reasons": [
+        "1 news mention(s)"
+      ],
+      "has_contact": false
+    },
+    {
+      "brand_name": "Boots reveals the biggest beauty",
+      "matched_query": "new beauty brand UK",
+      "evidence_link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWVZmem5jcWtSRk95RGRpOHM5MFV4WThQMzhqUnJXaWpwZWhOb1FQVFAyS0thTEl4elZDVFV1MDdFVUs5ZG4yblM5a1VoWWsxXzRCcDNUQm9yaFpZdlEwMEtuMVo0Q1duR3pXamtkVXlGT1h5VkRITy1YSllCY0lRanZIWXBZbG1hY0N2eW9SQlJZRkxJOTBVSzVNdWFTTjgtLXdFR2dxNWNpQl9nckxaQlpwTW8yRHVldGpqdnk2WWx2LTZDejlDeW5PQnVSOVk4S1BSMEYxT2FUU0tFM19rSGtwbTI?oc=5",
+      "website": "",
+      "news_mentions": [
+        {
+          "title": "Boots reveals the biggest beauty and wellness moments of 2026, alongside this year’s best-selling products - Boots UK",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWVZmem5jcWtSRk95RGRpOHM5MFV4WThQMzhqUnJXaWpwZWhOb1FQVFAyS0thTEl4elZDVFV1MDdFVUs5ZG4yblM5a1VoWWsxXzRCcDNUQm9yaFpZdlEwMEtuMVo0Q1duR3pXamtkVXlGT1h5VkRITy1YSllCY0lRanZIWXBZbG1hY0N2eW9SQlJZRkxJOTBVSzVNdWFTTjgtLXdFR2dxNWNpQl9nckxaQlpwTW8yRHVldGpqdnk2WWx2LTZDejlDeW5PQnVSOVk4S1BSMEYxT2FUU0tFM19rSGtwbTI?oc=5",
+          "published": "Fri, 11 Dec 2026 08:00:00 GMT"
+        }
+      ],
+      "contact": {
+        "primary_email": "",
+        "other_emails": [],
+        "contact_form_url": "",
+        "checked_pages": []
+      },
+      "site": {
+        "pages": {},
+        "fetched_pages": {},
+        "change_flags": []
+      },
+      "generated_at": "2026-12-22T14:50:27.559145+00:00",
       "score": 6,
       "score_reasons": [
         "1 news mention(s)"
@@ -1014,7 +1080,7 @@
         "fetched_pages": {},
         "change_flags": []
       },
-      "generated_at": "2026-12-21T16:41:32.825436+00:00",
+      "generated_at": "2026-12-22T14:50:28.339151+00:00",
       "score": 6,
       "score_reasons": [
         "1 news mention(s)"
@@ -1044,7 +1110,7 @@
         "fetched_pages": {},
         "change_flags": []
       },
-      "generated_at": "2026-12-21T16:41:33.615529+00:00",
+      "generated_at": "2026-12-22T14:50:28.868490+00:00",
       "score": 6,
       "score_reasons": [
         "1 news mention(s)"
@@ -1074,7 +1140,7 @@
         "fetched_pages": {},
         "change_flags": []
       },
-      "generated_at": "2026-12-21T16:41:34.333358+00:00",
+      "generated_at": "2026-12-22T14:50:29.407149+00:00",
       "score": 6,
       "score_reasons": [
         "1 news mention(s)"
@@ -1082,15 +1148,15 @@
       "has_contact": false
     },
     {
-      "brand_name": "Meet the make-up brands made",
+      "brand_name": "The Beauty Brand Women Over",
       "matched_query": "new beauty brand UK",
-      "evidence_link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54SVBQb0VnZ2hnMnF1Q2x3d2l1MmNKMU15X2xxejdWMmR3XzZZQ0VoTEFiczB5ZHF2NE9hei1QY0pnanFRTlZGcGxobHBPbm1GX0NHeGd4ZXdodzJCQWEzdXVGcDh0M1g2NGxVWGJjWGVCZ0NSUkNxMGFFcw?oc=5",
+      "evidence_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90WnhzSmtCU09YN0lkOGpRTlhnelZjR2diTXp2amRvMDdVSVNCXzBLSi1xMjNCVlVubms2a1dmNUJJT3VMdU9FZU1qWmxETlRfRk9UNnM4aVVBWGhyQTdOTUJWMWY5Tk01?oc=5",
       "website": "",
       "news_mentions": [
         {
-          "title": "Meet the make-up brands made for women over 40 - Harper's BAZAAR",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54SVBQb0VnZ2hnMnF1Q2x3d2l1MmNKMU15X2xxejdWMmR3XzZZQ0VoTEFiczB5ZHF2NE9hei1QY0pnanFRTlZGcGxobHBPbm1GX0NHeGd4ZXdodzJCQWEzdXVGcDh0M1g2NGxVWGJjWGVCZ0NSUkNxMGFFcw?oc=5",
-          "published": "Thu, 26 Nov 2026 08:00:00 GMT"
+          "title": "The Beauty Brand Women Over 40 Have Been Waiting For Is Finally Here - British Vogue",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90WnhzSmtCU09YN0lkOGpRTlhnelZjR2diTXp2amRvMDdVSVNCXzBLSi1xMjNCVlVubms2a1dmNUJJT3VMdU9FZU1qWmxETlRfRk9UNnM4aVVBWGhyQTdOTUJWMWY5Tk01?oc=5",
+          "published": "Wed, 09 Sep 2026 07:00:00 GMT"
         }
       ],
       "contact": {
@@ -1104,67 +1170,7 @@
         "fetched_pages": {},
         "change_flags": []
       },
-      "generated_at": "2026-12-21T16:41:34.889732+00:00",
-      "score": 6,
-      "score_reasons": [
-        "1 news mention(s)"
-      ],
-      "has_contact": false
-    },
-    {
-      "brand_name": "9 Niche Beauty Brands That",
-      "matched_query": "new beauty brand UK",
-      "evidence_link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMU52RjhPSWJSbjVTZmVST2g3SWdpbU04a1JKNmozV2V3eThFTVhlcmV2Y2M3RlVzbURPcDZTWDdwYm1SM053MFUzUG93THh5eGxIZ1RQTmtLc1JheE5ZSVhzcG9PSXdGOTlYTHY5SkIzaFd2QlVpMWJBSVRmaDh4aUlEejk?oc=5",
-      "website": "",
-      "news_mentions": [
-        {
-          "title": "9 Niche Beauty Brands That Deserve More Attention - SheerLuxe",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMU52RjhPSWJSbjVTZmVST2g3SWdpbU04a1JKNmozV2V3eThFTVhlcmV2Y2M3RlVzbURPcDZTWDdwYm1SM053MFUzUG93THh5eGxIZ1RQTmtLc1JheE5ZSVhzcG9PSXdGOTlYTHY5SkIzaFd2QlVpMWJBSVRmaDh4aUlEejk?oc=5",
-          "published": "Fri, 23 Oct 2026 07:00:00 GMT"
-        }
-      ],
-      "contact": {
-        "primary_email": "",
-        "other_emails": [],
-        "contact_form_url": "",
-        "checked_pages": []
-      },
-      "site": {
-        "pages": {},
-        "fetched_pages": {},
-        "change_flags": []
-      },
-      "generated_at": "2026-12-21T16:41:35.408271+00:00",
-      "score": 6,
-      "score_reasons": [
-        "1 news mention(s)"
-      ],
-      "has_contact": false
-    },
-    {
-      "brand_name": "Dragons' Den star Touker Suleyman's",
-      "matched_query": "new beauty brand London",
-      "evidence_link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdjg1V0xqaVdmSVZUTHc4VTgxZHBoUE5WM294VFNSaXJMR0tRMVVja3Y4MjlhRjg0S1lLMFh0Z0RTVGxkLThqd194a1hBTXR2cldFS3VjcU02WW5Tay1wcUs4cThGejZ4Uk9lU2ZzVGpUYXFqMEhDOXprd25DVDIxYWRDTEdKdnFqUHZQNG85emtNMmJXTzBBbHBPVTFZMXV2WGl0Y3d1TWhpUExqaGlRVk5rRGVVQWNlNkJ2SURQY1pzWXpkeUZvb3RMRQ?oc=5",
-      "website": "",
-      "news_mentions": [
-        {
-          "title": "Dragons' Den star Touker Suleyman's new beauty brand Lipstick London gets physical at Westfield - Retail Technology Innovation Hub",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdjg1V0xqaVdmSVZUTHc4VTgxZHBoUE5WM294VFNSaXJMR0tRMVVja3Y4MjlhRjg0S1lLMFh0Z0RTVGxkLThqd194a1hBTXR2cldFS3VjcU02WW5Tay1wcUs4cThGejZ4Uk9lU2ZzVGpUYXFqMEhDOXprd25DVDIxYWRDTEdKdnFqUHZQNG85emtNMmJXTzBBbHBPVTFZMXV2WGl0Y3d1TWhpUExqaGlRVk5rRGVVQWNlNkJ2SURQY1pzWXpkeUZvb3RMRQ?oc=5",
-          "published": "Mon, 05 Oct 2026 07:00:00 GMT"
-        }
-      ],
-      "contact": {
-        "primary_email": "",
-        "other_emails": [],
-        "contact_form_url": "",
-        "checked_pages": []
-      },
-      "site": {
-        "pages": {},
-        "fetched_pages": {},
-        "change_flags": []
-      },
-      "generated_at": "2026-12-21T16:41:35.955125+00:00",
+      "generated_at": "2026-12-22T14:50:29.971396+00:00",
       "score": 6,
       "score_reasons": [
         "1 news mention(s)"
@@ -1194,7 +1200,7 @@
         "fetched_pages": {},
         "change_flags": []
       },
-      "generated_at": "2026-12-21T16:41:36.715216+00:00",
+      "generated_at": "2026-12-22T14:50:30.551569+00:00",
       "score": 6,
       "score_reasons": [
         "1 news mention(s)"
@@ -1202,15 +1208,15 @@
       "has_contact": false
     },
     {
-      "brand_name": "Professional Beauty London 2026: Highlights",
+      "brand_name": "Dragons' Den star Touker Suleyman's",
       "matched_query": "new beauty brand London",
-      "evidence_link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONHo2RF82RmlLei05UE8zaXZQWXdtQXM4dmZrWUJ1XzFWSktiWUdPNDZLLXlBNmdLRkhud0tPaGNHME5XM1R5cEltMWU1TzlFSkZ4T21SbHJoNkV2TDNmWHFnMDhpeUlqbWlWR0FYbWpqb2g2US03d2FkemhkMUpvXzBJRHpKSmZiTmZFRE41Tk0yQQ?oc=5",
+      "evidence_link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdjg1V0xqaVdmSVZUTHc4VTgxZHBoUE5WM294VFNSaXJMR0tRMVVja3Y4MjlhRjg0S1lLMFh0Z0RTVGxkLThqd194a1hBTXR2cldFS3VjcU02WW5Tay1wcUs4cThGejZ4Uk9lU2ZzVGpUYXFqMEhDOXprd25DVDIxYWRDTEdKdnFqUHZQNG85emtNMmJXTzBBbHBPVTFZMXV2WGl0Y3d1TWhpUExqaGlRVk5rRGVVQWNlNkJ2SURQY1pzWXpkeUZvb3RMRQ?oc=5",
       "website": "",
       "news_mentions": [
         {
-          "title": "Professional Beauty London 2026: Highlights & Event Overview - Professional Beauty",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONHo2RF82RmlLei05UE8zaXZQWXdtQXM4dmZrWUJ1XzFWSktiWUdPNDZLLXlBNmdLRkhud0tPaGNHME5XM1R5cEltMWU1TzlFSkZ4T21SbHJoNkV2TDNmWHFnMDhpeUlqbWlWR0FYbWpqb2g2US03d2FkemhkMUpvXzBJRHpKSmZiTmZFRE41Tk0yQQ?oc=5",
-          "published": "Fri, 09 Oct 2026 07:00:00 GMT"
+          "title": "Dragons' Den star Touker Suleyman's new beauty brand Lipstick London gets physical at Westfield - Retail Technology Innovation Hub",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdjg1V0xqaVdmSVZUTHc4VTgxZHBoUE5WM294VFNSaXJMR0tRMVVja3Y4MjlhRjg0S1lLMFh0Z0RTVGxkLThqd194a1hBTXR2cldFS3VjcU02WW5Tay1wcUs4cThGejZ4Uk9lU2ZzVGpUYXFqMEhDOXprd25DVDIxYWRDTEdKdnFqUHZQNG85emtNMmJXTzBBbHBPVTFZMXV2WGl0Y3d1TWhpUExqaGlRVk5rRGVVQWNlNkJ2SURQY1pzWXpkeUZvb3RMRQ?oc=5",
+          "published": "Mon, 05 Oct 2026 07:00:00 GMT"
         }
       ],
       "contact": {
@@ -1224,37 +1230,7 @@
         "fetched_pages": {},
         "change_flags": []
       },
-      "generated_at": "2026-12-21T16:41:37.281688+00:00",
-      "score": 6,
-      "score_reasons": [
-        "1 news mention(s)"
-      ],
-      "has_contact": false
-    },
-    {
-      "brand_name": "Viral beauty brand Sephora to",
-      "matched_query": "new beauty brand London",
-      "evidence_link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOGc4OFBXSmRkNmVzc0NTdXcxdk5POXFiYzlDNGV6NTkyc29FX01DYU5FZ2xMaTlOVGI2eU5pYWFrTXhnQWxsOVByRzlRVVJOYXlOSC13eTlLM2JCNC1aZXk4MW9tNEFZenBPbzFoSk95eE5jYmktRVYyMVBlZkRnT0FNS1I?oc=5",
-      "website": "",
-      "news_mentions": [
-        {
-          "title": "Viral beauty brand Sephora to open two new stores in London - London Evening Standard",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOGc4OFBXSmRkNmVzc0NTdXcxdk5POXFiYzlDNGV6NTkyc29FX01DYU5FZ2xMaTlOVGI2eU5pYWFrTXhnQWxsOVByRzlRVVJOYXlOSC13eTlLM2JCNC1aZXk4MW9tNEFZenBPbzFoSk95eE5jYmktRVYyMVBlZkRnT0FNS1I?oc=5",
-          "published": "Tue, 09 Jun 2026 07:00:00 GMT"
-        }
-      ],
-      "contact": {
-        "primary_email": "",
-        "other_emails": [],
-        "contact_form_url": "",
-        "checked_pages": []
-      },
-      "site": {
-        "pages": {},
-        "fetched_pages": {},
-        "change_flags": []
-      },
-      "generated_at": "2026-12-21T16:41:37.817707+00:00",
+      "generated_at": "2026-12-22T14:50:31.093096+00:00",
       "score": 6,
       "score_reasons": [
         "1 news mention(s)"
@@ -1284,7 +1260,7 @@
         "fetched_pages": {},
         "change_flags": []
       },
-      "generated_at": "2026-12-21T16:41:38.318523+00:00",
+      "generated_at": "2026-12-22T14:50:31.689150+00:00",
       "score": 6,
       "score_reasons": [
         "1 news mention(s)"
@@ -1292,15 +1268,15 @@
       "has_contact": false
     },
     {
-      "brand_name": "Brilliant British beauty brands to",
+      "brand_name": "Viral beauty brand Sephora to",
       "matched_query": "new beauty brand London",
-      "evidence_link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNN2NBRUM2SmdQeE9HdVllS2M4RkVlQ0NHNldoNHhUTi1tMzlZYm9Gb0l3MUVJWnBHV3Nxamp6ZHNQRnBOSkdJNXNwUWluYVRVa3JyVGx2Z3Zfbmdnc05FY0pSVmNwZlVtMFRIMVF3QnBTd1JsY1kxZTYyelAwMTZ4YnJZT1VRalNiQU1VMG9kcjdURDg?oc=5",
+      "evidence_link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOGc4OFBXSmRkNmVzc0NTdXcxdk5POXFiYzlDNGV6NTkyc29FX01DYU5FZ2xMaTlOVGI2eU5pYWFrTXhnQWxsOVByRzlRVVJOYXlOSC13eTlLM2JCNC1aZXk4MW9tNEFZenBPbzFoSk95eE5jYmktRVYyMVBlZkRnT0FNS1I?oc=5",
       "website": "",
       "news_mentions": [
         {
-          "title": "Brilliant British beauty brands to shop now - Luxury London",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNN2NBRUM2SmdQeE9HdVllS2M4RkVlQ0NHNldoNHhUTi1tMzlZYm9Gb0l3MUVJWnBHV3Nxamp6ZHNQRnBOSkdJNXNwUWluYVRVa3JyVGx2Z3Zfbmdnc05FY0pSVmNwZlVtMFRIMVF3QnBTd1JsY1kxZTYyelAwMTZ4YnJZT1VRalNiQU1VMG9kcjdURDg?oc=5",
-          "published": "Thu, 24 Sep 2026 07:00:00 GMT"
+          "title": "Viral beauty brand Sephora to open two new stores in London - London Evening Standard",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOGc4OFBXSmRkNmVzc0NTdXcxdk5POXFiYzlDNGV6NTkyc29FX01DYU5FZ2xMaTlOVGI2eU5pYWFrTXhnQWxsOVByRzlRVVJOYXlOSC13eTlLM2JCNC1aZXk4MW9tNEFZenBPbzFoSk95eE5jYmktRVYyMVBlZkRnT0FNS1I?oc=5",
+          "published": "Tue, 09 Jun 2026 07:00:00 GMT"
         }
       ],
       "contact": {
@@ -1314,7 +1290,37 @@
         "fetched_pages": {},
         "change_flags": []
       },
-      "generated_at": "2026-12-21T16:41:38.831656+00:00",
+      "generated_at": "2026-12-22T14:50:32.231127+00:00",
+      "score": 6,
+      "score_reasons": [
+        "1 news mention(s)"
+      ],
+      "has_contact": false
+    },
+    {
+      "brand_name": "Professional Beauty London 2026: Highlights",
+      "matched_query": "new beauty brand London",
+      "evidence_link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONHo2RF82RmlLei05UE8zaXZQWXdtQXM4dmZrWUJ1XzFWSktiWUdPNDZLLXlBNmdLRkhud0tPaGNHME5XM1R5cEltMWU1TzlFSkZ4T21SbHJoNkV2TDNmWHFnMDhpeUlqbWlWR0FYbWpqb2g2US03d2FkemhkMUpvXzBJRHpKSmZiTmZFRE41Tk0yQQ?oc=5",
+      "website": "",
+      "news_mentions": [
+        {
+          "title": "Professional Beauty London 2026: Highlights & Event Overview - Professional Beauty",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONHo2RF82RmlLei05UE8zaXZQWXdtQXM4dmZrWUJ1XzFWSktiWUdPNDZLLXlBNmdLRkhud0tPaGNHME5XM1R5cEltMWU1TzlFSkZ4T21SbHJoNkV2TDNmWHFnMDhpeUlqbWlWR0FYbWpqb2g2US03d2FkemhkMUpvXzBJRHpKSmZiTmZFRE41Tk0yQQ?oc=5",
+          "published": "Fri, 09 Oct 2026 07:00:00 GMT"
+        }
+      ],
+      "contact": {
+        "primary_email": "",
+        "other_emails": [],
+        "contact_form_url": "",
+        "checked_pages": []
+      },
+      "site": {
+        "pages": {},
+        "fetched_pages": {},
+        "change_flags": []
+      },
+      "generated_at": "2026-12-22T14:50:32.782459+00:00",
       "score": 6,
       "score_reasons": [
         "1 news mention(s)"
@@ -1344,7 +1350,7 @@
         "fetched_pages": {},
         "change_flags": []
       },
-      "generated_at": "2026-12-21T16:41:39.382844+00:00",
+      "generated_at": "2026-12-22T14:50:33.301737+00:00",
       "score": 6,
       "score_reasons": [
         "1 news mention(s)"
@@ -1374,7 +1380,37 @@
         "fetched_pages": {},
         "change_flags": []
       },
-      "generated_at": "2026-12-21T16:41:39.898189+00:00",
+      "generated_at": "2026-12-22T14:50:33.847659+00:00",
+      "score": 6,
+      "score_reasons": [
+        "1 news mention(s)"
+      ],
+      "has_contact": false
+    },
+    {
+      "brand_name": "Down to Business with CB",
+      "matched_query": "new beauty brand London",
+      "evidence_link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Sb1VxMFpRR2lnZkhfX2hnb0Z5eU4xbGVZeHMxQ19JNEtQRjFfaDlWSHktZndiaTloSmNMa2IyNGpGMXR1RXhMajNJZlJlTEt3Zzd2dkR4M0tmVXZtQzItd0pVREg?oc=5",
+      "website": "",
+      "news_mentions": [
+        {
+          "title": "Down to Business with CB gives insight into the worklives of some of beauty’s biggest names - Cosmetics Business",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Sb1VxMFpRR2lnZkhfX2hnb0Z5eU4xbGVZeHMxQ19JNEtQRjFfaDlWSHktZndiaTloSmNMa2IyNGpGMXR1RXhMajNJZlJlTEt3Zzd2dkR4M0tmVXZtQzItd0pVREg?oc=5",
+          "published": "Thu, 15 Oct 2026 07:00:00 GMT"
+        }
+      ],
+      "contact": {
+        "primary_email": "",
+        "other_emails": [],
+        "contact_form_url": "",
+        "checked_pages": []
+      },
+      "site": {
+        "pages": {},
+        "fetched_pages": {},
+        "change_flags": []
+      },
+      "generated_at": "2026-12-22T14:50:34.447412+00:00",
       "score": 6,
       "score_reasons": [
         "1 news mention(s)"
@@ -1404,7 +1440,7 @@
         "fetched_pages": {},
         "change_flags": []
       },
-      "generated_at": "2026-12-21T16:41:40.443734+00:00",
+      "generated_at": "2026-12-22T14:50:34.985078+00:00",
       "score": 6,
       "score_reasons": [
         "1 news mention(s)"
@@ -1434,37 +1470,7 @@
         "fetched_pages": {},
         "change_flags": []
       },
-      "generated_at": "2026-12-21T16:41:40.966332+00:00",
-      "score": 6,
-      "score_reasons": [
-        "1 news mention(s)"
-      ],
-      "has_contact": false
-    },
-    {
-      "brand_name": "How To Go Viral: A",
-      "matched_query": "UK makeup brand launch",
-      "evidence_link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaXZTdTRkcHg5d3VTT2M4NEpFbUdVOGgyN3Q0OEw5eUVzZ0tPRW5XOWtaWmUzTGN2akRkdlRxR2FPcmFIMnNVVnUzY3EyRWtyX0tnNGgzZE1rT1l6OXVQc1g4M2hyckNhbjNMU2xRMnBRNG1GcXhjTTZhMEZLcTI0V0ZfRG1IMWRTQUFodmluWU9hLUIxcE9ncm42ZktFMkhZNTNZcUlnSWF6dw?oc=5",
-      "website": "",
-      "news_mentions": [
-        {
-          "title": "How To Go Viral: A Masterclass From The Biggest TikTok Beauty Brands - British Beauty Council",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaXZTdTRkcHg5d3VTT2M4NEpFbUdVOGgyN3Q0OEw5eUVzZ0tPRW5XOWtaWmUzTGN2akRkdlRxR2FPcmFIMnNVVnUzY3EyRWtyX0tnNGgzZE1rT1l6OXVQc1g4M2hyckNhbjNMU2xRMnBRNG1GcXhjTTZhMEZLcTI0V0ZfRG1IMWRTQUFodmluWU9hLUIxcE9ncm42ZktFMkhZNTNZcUlnSWF6dw?oc=5",
-          "published": "Wed, 17 Jun 2026 05:44:26 GMT"
-        }
-      ],
-      "contact": {
-        "primary_email": "",
-        "other_emails": [],
-        "contact_form_url": "",
-        "checked_pages": []
-      },
-      "site": {
-        "pages": {},
-        "fetched_pages": {},
-        "change_flags": []
-      },
-      "generated_at": "2026-12-21T16:41:41.508957+00:00",
+      "generated_at": "2026-12-22T14:50:35.611659+00:00",
       "score": 6,
       "score_reasons": [
         "1 news mention(s)"
@@ -1494,37 +1500,7 @@
         "fetched_pages": {},
         "change_flags": []
       },
-      "generated_at": "2026-12-21T16:41:42.030897+00:00",
-      "score": 6,
-      "score_reasons": [
-        "1 news mention(s)"
-      ],
-      "has_contact": false
-    },
-    {
-      "brand_name": "Beauty Retail Expansion 2026: New",
-      "matched_query": "UK makeup brand launch",
-      "evidence_link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMm1nWEwySnRXSUU5dVJ3b1dZSDJuZndCd2NUX2N2ZUdwY0xVbGxlSEM3cm1WbWN0YUwtNUVvZHR5bHVFVGdwN1o4LVdPazhDVm1sbV9TY2pTMFN6djJkeFV2SnkzR19BMmJ1ZmZFSnRySFJqNDZkbmtEQm05MmZwWFZpZVZ3SVk?oc=5",
-      "website": "",
-      "news_mentions": [
-        {
-          "title": "Beauty Retail Expansion 2026: New Brand Launches at Ulta Beauty, Sephora, Target, and SpaceNK - BeautyMatter",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMm1nWEwySnRXSUU5dVJ3b1dZSDJuZndCd2NUX2N2ZUdwY0xVbGxlSEM3cm1WbWN0YUwtNUVvZHR5bHVFVGdwN1o4LVdPazhDVm1sbV9TY2pTMFN6djJkeFV2SnkzR19BMmJ1ZmZFSnRySFJqNDZkbmtEQm05MmZwWFZpZVZ3SVk?oc=5",
-          "published": "Tue, 20 Oct 2026 07:00:00 GMT"
-        }
-      ],
-      "contact": {
-        "primary_email": "",
-        "other_emails": [],
-        "contact_form_url": "",
-        "checked_pages": []
-      },
-      "site": {
-        "pages": {},
-        "fetched_pages": {},
-        "change_flags": []
-      },
-      "generated_at": "2026-12-21T16:41:42.581469+00:00",
+      "generated_at": "2026-12-22T14:50:36.191339+00:00",
       "score": 6,
       "score_reasons": [
         "1 news mention(s)"
@@ -1554,7 +1530,7 @@
         "fetched_pages": {},
         "change_flags": []
       },
-      "generated_at": "2026-12-21T16:41:43.114400+00:00",
+      "generated_at": "2026-12-22T14:50:36.734740+00:00",
       "score": 6,
       "score_reasons": [
         "1 news mention(s)"
@@ -1584,7 +1560,37 @@
         "fetched_pages": {},
         "change_flags": []
       },
-      "generated_at": "2026-12-21T16:41:43.673040+00:00",
+      "generated_at": "2026-12-22T14:50:37.264337+00:00",
+      "score": 6,
+      "score_reasons": [
+        "1 news mention(s)"
+      ],
+      "has_contact": false
+    },
+    {
+      "brand_name": "Can Beauty’s ‘Limited-Edition’ Launch Strategy Last?",
+      "matched_query": "UK makeup brand launch",
+      "evidence_link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQmlob1NkUTUtRVZENjB2bm8xNnVVUjRoMnBvaTJDOXdNcHBGczBLTnhTdEU4UWlIdzdlbEhWX3k0RmdjQ0FhQjJLUkxtS1BYYWV2Rk5FcVRRdk9uWmotdEtVaXlKSWtZY0JzOHNqTGNIMmxrQklpVlBUUFpUbW5HLThJSGNCeWd5T2ZmX1hVYk9FQ210THZ0MGhSYmlad29vWlhKS0NFbzk?oc=5",
+      "website": "",
+      "news_mentions": [
+        {
+          "title": "Can Beauty’s ‘Limited-Edition’ Launch Strategy Last? - The Business of Fashion",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQmlob1NkUTUtRVZENjB2bm8xNnVVUjRoMnBvaTJDOXdNcHBGczBLTnhTdEU4UWlIdzdlbEhWX3k0RmdjQ0FhQjJLUkxtS1BYYWV2Rk5FcVRRdk9uWmotdEtVaXlKSWtZY0JzOHNqTGNIMmxrQklpVlBUUFpUbW5HLThJSGNCeWd5T2ZmX1hVYk9FQ210THZ0MGhSYmlad29vWlhKS0NFbzk?oc=5",
+          "published": "Fri, 01 May 2026 07:00:00 GMT"
+        }
+      ],
+      "contact": {
+        "primary_email": "",
+        "other_emails": [],
+        "contact_form_url": "",
+        "checked_pages": []
+      },
+      "site": {
+        "pages": {},
+        "fetched_pages": {},
+        "change_flags": []
+      },
+      "generated_at": "2026-12-22T14:50:37.812820+00:00",
       "score": 6,
       "score_reasons": [
         "1 news mention(s)"
@@ -1614,7 +1620,7 @@
         "fetched_pages": {},
         "change_flags": []
       },
-      "generated_at": "2026-12-21T16:41:44.189452+00:00",
+      "generated_at": "2026-12-22T14:50:38.371789+00:00",
       "score": 6,
       "score_reasons": [
         "1 news mention(s)"
@@ -1644,7 +1650,7 @@
         "fetched_pages": {},
         "change_flags": []
       },
-      "generated_at": "2026-12-21T16:41:44.679435+00:00",
+      "generated_at": "2026-12-22T14:50:38.927220+00:00",
       "score": 6,
       "score_reasons": [
         "1 news mention(s)"
@@ -1652,15 +1658,15 @@
       "has_contact": false
     },
     {
-      "brand_name": "Down to Business with CB",
+      "brand_name": "Outside In and Nature of",
       "matched_query": "London makeup brand launch",
-      "evidence_link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Sb1VxMFpRR2lnZkhfX2hnb0Z5eU4xbGVZeHMxQ19JNEtQRjFfaDlWSHktZndiaTloSmNMa2IyNGpGMXR1RXhMajNJZlJlTEt3Zzd2dkR4M0tmVXZtQzItd0pVREg?oc=5",
+      "evidence_link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBDVVBNZUMxVzNHOF9LaTJRdmp1UlQ4amVYMHlocHIyTUF6bzBfV0dlRUIyeHVvYnoxQ2wzc3RGZzN2a242S1l2dTJ4SURYSUR2c3c4c2RxXzYyYVdwRWxvVmVTUEF1RG9ialFSNlBwckdkUQ?oc=5",
       "website": "",
       "news_mentions": [
         {
-          "title": "Down to Business with CB gives insight into the worklives of some of beauty’s biggest names - Cosmetics Business",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Sb1VxMFpRR2lnZkhfX2hnb0Z5eU4xbGVZeHMxQ19JNEtQRjFfaDlWSHktZndiaTloSmNMa2IyNGpGMXR1RXhMajNJZlJlTEt3Zzd2dkR4M0tmVXZtQzItd0pVREg?oc=5",
-          "published": "Thu, 15 Oct 2026 07:00:00 GMT"
+          "title": "Outside In and Nature of Things to Launch at Liberty London - BeautyNewsDaily",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBDVVBNZUMxVzNHOF9LaTJRdmp1UlQ4amVYMHlocHIyTUF6bzBfV0dlRUIyeHVvYnoxQ2wzc3RGZzN2a242S1l2dTJ4SURYSUR2c3c4c2RxXzYyYVdwRWxvVmVTUEF1RG9ialFSNlBwckdkUQ?oc=5",
+          "published": "Thu, 05 Nov 2026 08:00:00 GMT"
         }
       ],
       "contact": {
@@ -1674,7 +1680,7 @@
         "fetched_pages": {},
         "change_flags": []
       },
-      "generated_at": "2026-12-21T16:41:45.215961+00:00",
+      "generated_at": "2026-12-22T14:50:39.438337+00:00",
       "score": 6,
       "score_reasons": [
         "1 news mention(s)"
