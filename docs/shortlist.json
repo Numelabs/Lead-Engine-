@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:06:53.997348+00:00",
+  "generated_at": "2027-01-01T15:39:33.013133+00:00",
   "rules": {
     "requires_website": true,
     "requires_contact": true
@@ -61,10 +61,12 @@
         },
         "change_flags": [
           "homepage",
-          "shop"
+          "products",
+          "shop",
+          "collections"
         ]
       },
-      "generated_at": "2026-12-31T15:05:45.853775+00:00",
+      "generated_at": "2027-01-01T15:38:22.778847+00:00",
       "score": 71,
       "score_reasons": [
         "Contact method found",
@@ -122,12 +124,10 @@
         },
         "change_flags": [
           "homepage",
-          "products",
-          "shop",
-          "collections"
+          "shop"
         ]
       },
-      "generated_at": "2026-12-31T15:06:04.159407+00:00",
+      "generated_at": "2027-01-01T15:38:40.717202+00:00",
       "score": 71,
       "score_reasons": [
         "Contact method found",
@@ -186,7 +186,7 @@
         },
         "change_flags": []
       },
-      "generated_at": "2026-12-31T15:05:26.461687+00:00",
+      "generated_at": "2027-01-01T15:38:02.810724+00:00",
       "score": 51,
       "score_reasons": [
         "Contact method found",
